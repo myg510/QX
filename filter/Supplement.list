@@ -15,3 +15,9 @@
 
 # === 自定义规则从下方开始 ===
 
+# --- 国内常用服务快速直连：放在最前面，减少进入大规则表匹配 ---
+host-suffix,cn,direct
+host-suffix,alipay.com,direct
+host-suffix,aliyun.com,direct
+host-suffix,weixin.com,direct
+host-suffix,wechat.com,direct
