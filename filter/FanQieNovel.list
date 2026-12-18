@@ -1,0 +1,9 @@
+host-suffix, pangolin-sdk-toutiao.com, reject
+host-suffix, pangolin-sdk-toutiao-b.com, reject
+host-suffix, pglstatp-toutiao.com, reject
+host-suffix, oceanengine.com, reject
+host-suffix, mon.snssdk.com, reject
+host-suffix, mcs.snssdk.com, reject
+host-suffix, apm.snssdk.com, reject
+host-suffix, toblog.snssdk.com, reject
+host-suffix, dig.bdurl.net, reject
